@@ -12,8 +12,7 @@ A simple event-driven backend system using Apache Kafka to demonstrate producer-
 - Apache Kafka
 - Spring Boot
 
-  ## 🏗️ Architecture
-
+## 🏗️ Architecture
 Producer service publishes events to Kafka topics.
 Consumer service subscribes to topics and processes events asynchronously.
 
