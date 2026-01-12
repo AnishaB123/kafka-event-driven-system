@@ -25,16 +25,15 @@ Kafka acts as a message broker to enable loose coupling, scalability, and fault 
 3. Consumer listens to the topic and processes messages in real time.
 4. System supports asynchronous and scalable event processing.
 
-
-## 📌 Use Case
-Simulates real-time event processing commonly used in distributed systems such as order processing, notifications, and log streaming.
-
 ## ▶️ How to Run
 
 1. Start Zookeeper and Kafka broker.
 2. Create required Kafka topics.
 3. Run the producer application.
 4. Run the consumer application to process events.
+
+## 📌 Use Case
+Simulates real-time event processing commonly used in distributed systems such as order processing, notifications, and log streaming.
 
 
 ## 👤 Author
